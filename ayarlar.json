@@ -1,0 +1,16 @@
+{
+    "token": "MTQxMDk0MTcwMDc4MzczNDkyNw.GQiZ2g.DrZBFnxtsnZOnLQeoRLe9QdcUnCdsnq-4UAGPA",
+    "prefix": "!",
+    "owner_id": "792445608157380628",
+    "mongo_url": "mongodb+srv://GameLounge:<db_password>@cluster0.ivwftos.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+    "roles": {
+        "free_role_id": "",
+        "boost_role_id": "",
+        "vip_role_id": ""
+    },
+    "channels": {
+        "free_chat_id": "1201855488866648082",
+        "boost_chat_id": "1201855488866648083",
+        "vip_chat_id": "1201855489273770044"
+    }
+}
